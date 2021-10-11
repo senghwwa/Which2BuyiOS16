@@ -5,7 +5,7 @@
 //  Created by Seng Hwa on 09/10/2021.
 //
 
-//
+//  Original is Which2Buy
 //  ContentView.swift
 //  Which2Buy
 //
