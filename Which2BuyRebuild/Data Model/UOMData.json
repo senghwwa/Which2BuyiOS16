@@ -1,0 +1,291 @@
+[
+    {
+        "id": 1,
+        "firstUom": "0-gm",
+        "secondUom": "0-gm",
+        "category": "0-Weight",
+        "conversion": 1.00000000
+    },
+    {
+        "id": 2,
+        "firstUom": "0-gm",
+        "secondUom": "1-kg",
+        "category": "0-Weight",
+        "conversion": 0.001
+    },
+    {
+        "id": 3,
+        "firstUom": "0-gm",
+        "secondUom": "3-lb",
+        "category": "0-Weight",
+        "conversion": 0.00220462
+    },
+    {
+        "id": 4,
+        "firstUom": "0-gm",
+        "secondUom": "2-oz",
+        "category": "0-Weight",
+        "conversion": 0.03527396
+    },
+    {
+        "id": 5,
+        "firstUom": "1-kg",
+        "secondUom": "0-gm",
+        "category": "0-Weight",
+        "conversion": 1000.00
+    },
+    {
+        "id": 6,
+        "firstUom": "1-kg",
+        "secondUom": "1-kg",
+        "category": "0-Weight",
+        "conversion": 1.00000000
+    },
+    {
+        "id": 7,
+        "firstUom": "1-kg",
+        "secondUom": "3-lb",
+        "category": "0-Weight",
+        "conversion": 2.20462262
+    },
+    {
+        "id": 8,
+        "firstUom": "1-kg",
+        "secondUom": "2-oz",
+        "category": "0-Weight",
+        "conversion": 35.2739619
+    },
+    {
+        "id": 9,
+        "firstUom": "3-lb",
+        "secondUom": "0-gm",
+        "category": "0-Weight",
+        "conversion": 453.59237
+    },
+    {
+        "id": 10,
+        "firstUom": "3-lb",
+        "secondUom": "1-kg",
+        "category": "0-Weight",
+        "conversion": 0.45359237
+    },
+    {
+        "id": 11,
+        "firstUom": "3-lb",
+        "secondUom": "3-lb",
+        "category": "0-Weight",
+        "conversion": 1.000
+    },
+    {
+        "id": 12,
+        "firstUom": "3-lb",
+        "secondUom": "2-oz",
+        "category": "0-Weight",
+        "conversion": 16.0
+    },
+    {
+        "id": 13,
+        "firstUom": "2-oz",
+        "secondUom": "0-gm",
+        "category": "0-Weight",
+        "conversion": 28.3495231
+    },
+    {
+        "id": 14,
+        "firstUom": "2-oz",
+        "secondUom": "1-kg",
+        "category": "0-Weight",
+        "conversion": 0.002834952
+    },
+    {
+        "id": 15,
+        "firstUom": "2-oz",
+        "secondUom": "3-lb",
+        "category": "0-Weight",
+        "conversion": 0.0625
+    },
+    {
+        "id": 16,
+        "firstUom": "2-oz",
+        "secondUom": "2-oz",
+        "category": "0-Weight",
+        "conversion": 1.000
+    },
+    {
+        "id": 100,
+        "firstUom": "3-ft",
+        "secondUom": "3-ft",
+        "category": "1-Length",
+        "conversion": 1.00000000
+    },
+    {
+        "id": 101,
+        "firstUom": "3-ft",
+        "secondUom": "2-in",
+        "category": "1-Length",
+        "conversion": 12.0
+    },
+    {
+        "id": 102,
+        "firstUom": "3-ft",
+        "secondUom": "1-m",
+        "category": "1-Length",
+        "conversion": 0.3048
+    },
+    {
+        "id": 103,
+        "firstUom": "3-ft",
+        "secondUom": "0-mm",
+        "category": "1-Length",
+        "conversion": 304.8
+    },
+    
+    {
+        "id": 104,
+        "firstUom": "2-in",
+        "secondUom": "3-ft",
+        "category": "1-Length",
+        "conversion": 0.08333333
+    },
+    {
+        "id": 105,
+        "firstUom": "2-in",
+        "secondUom": "2-in",
+        "category": "1-Length",
+        "conversion": 1.00000000
+    },
+    {
+        "id": 106,
+        "firstUom": "2-in",
+        "secondUom": "1-m",
+        "category": "1-Length",
+        "conversion": 0.0254
+    },
+    {
+        "id": 107,
+        "firstUom": "2-in",
+        "secondUom": "0-mm",
+        "category": "1-Length",
+        "conversion": 25.4
+    },
+    {
+        "id": 108,
+        "firstUom": "1-m",
+        "secondUom": "3-ft",
+        "category": "1-Length",
+        "conversion": 3.2808399
+    },
+    {
+        "id": 109,
+        "firstUom": "1-m",
+        "secondUom": "2-in",
+        "category": "1-Length",
+        "conversion": 39.3700787
+    },
+    {
+        "id": 110,
+        "firstUom": "1-m",
+        "secondUom": "1-m",
+        "category": "1-Length",
+        "conversion": 1.00000000
+    },
+    {
+        "id": 111,
+        "firstUom": "1-m",
+        "secondUom": "0-mm",
+        "category": "1-Length",
+        "conversion": 1000.0
+    },
+    {
+        "id": 112,
+        "firstUom": "0-mm",
+        "secondUom": "3-ft",
+        "category": "1-Length",
+        "conversion": 0.0328084
+    },
+    {
+        "id": 113,
+        "firstUom": "0-mm",
+        "secondUom": "2-in",
+        "category": "1-Length",
+        "conversion": 0.03937008
+    },
+    {
+        "id": 114,
+        "firstUom": "0-mm",
+        "secondUom": "1-m",
+        "category": "1-Length",
+        "conversion": 0.001
+    },
+    {
+        "id": 115,
+        "firstUom": "0-mm",
+        "secondUom": "0-mm",
+        "category": "1-Length",
+        "conversion": 1.00000000
+    },
+    {
+        "id": 200,
+        "firstUom": "2-fl-oz",
+        "secondUom": "2-fl-oz",
+        "category": "2-Volume",
+        "conversion": 1.00000000
+    },
+    {
+        "id": 201,
+        "firstUom": "2-fl-oz",
+        "secondUom": "1-lt",
+        "category": "2-Volume",
+        "conversion": 0.02841308
+    },
+    {
+        "id": 202,
+        "firstUom": "2-fl-oz",
+        "secondUom": "0-ml",
+        "category": "2-Volume",
+        "conversion": 28.413075
+    },
+    {
+        "id": 203,
+        "firstUom": "1-lt",
+        "secondUom": "2-fl-oz",
+        "category": "2-Volume",
+        "conversion": 35.1950642
+    },
+    {
+        "id": 204,
+        "firstUom": "1-lt",
+        "secondUom": "1-lt",
+        "category": "2-Volume",
+        "conversion": 1.00000000
+    },
+    {
+        "id": 205,
+        "firstUom": "1-lt",
+        "secondUom": "0-ml",
+        "category": "2-Volume",
+        "conversion": 1000.0
+    },
+    {
+        "id": 206,
+        "firstUom": "0-ml",
+        "secondUom": "2-fl-oz",
+        "category": "2-Volume",
+        "conversion": 0.03519506
+    },
+    {
+        "id": 207,
+        "firstUom": "0-ml",
+        "secondUom": "1-lt",
+        "category": "2-Volume",
+        "conversion": 0.001
+    },
+    {
+        "id": 208,
+        "firstUom": "0-ml",
+        "secondUom": "0-ml",
+        "category": "2-Volume",
+        "conversion": 1.00000000
+    }
+]
+
