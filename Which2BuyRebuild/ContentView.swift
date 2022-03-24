@@ -254,7 +254,7 @@ struct ContentView: View {
                         // Category pick
                         Section {
                             Picker("", selection: categorySelection) {
-                                ForEach(0 ..< categoryList.count) {
+                                ForEach(0 ..< categoryList.count, id:\.self) {
                                     Text("\(String(self.categoryList[$0].dropFirst(2)))")
                                 }
                             }
@@ -327,7 +327,7 @@ struct ContentView: View {
                                     }
                                     
                                     Picker("Unit", selection: p) {
-                                        ForEach(0 ..< packaging1Units.count) {
+                                        ForEach(0 ..< packaging1Units.count, id:\.self) {
                                             Text("\(String(self.packaging1Units[$0].dropFirst(2)))")
                                                 .font(.caption)
                                                 .fontWeight(.heavy)
@@ -415,7 +415,7 @@ struct ContentView: View {
                                     }
                                     
                                     Picker("Unit", selection: $item2UnitIndex) {
-                                        ForEach(0 ..< packaging2Units.count) {
+                                        ForEach(0 ..< packaging2Units.count, id:\.self) {
                                             Text("\(String(self.packaging2Units[$0].dropFirst(2)))")
                                                 .font(.caption)
                                                 .fontWeight(.heavy)
@@ -445,7 +445,6 @@ struct ContentView_Previews: PreviewProvider {
     static var previews: some View {
         Group {
             ContentView()
-            
         }
     }
 }
