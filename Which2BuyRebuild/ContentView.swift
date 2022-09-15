@@ -241,7 +241,7 @@ struct ContentView: View {
                         .font(Font.custom("Copperplate", size: 16))
                         //.fontWeight(.heavy)
                         .foregroundColor(Color.white)
-                        .padding(.bottom, -30.0)
+                        //.padding(.bottom, -30.0)
                         .padding(.horizontal,5)
                 }
                 
