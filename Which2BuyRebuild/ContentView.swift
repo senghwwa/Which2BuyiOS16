@@ -261,7 +261,9 @@ struct ContentView: View {
                             // Used .id property to force refresh of picker
                             .id(UUID())
                             .pickerStyle(SegmentedPickerStyle())
-                            .shadow(radius: 10)
+                            .shadow(radius: 9)
+                            .hoverEffect(.lift)
+                        
                         }
                         
                         // First item
