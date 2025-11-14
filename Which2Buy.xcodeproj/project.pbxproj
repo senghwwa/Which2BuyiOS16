@@ -131,8 +131,8 @@
 		7CE6E3CB2711C6E100897011 /* Which2BuyRebuildUITests */ = {
 			isa = PBXGroup;
 			children = (
-				7CE6E3CC2711C6E100897011 /* Which2BuyRebuildUITests.swift */,
 				7CE6E3CE2711C6E100897011 /* Which2BuyRebuildUITestsLaunchTests.swift */,
+				7CE6E3CC2711C6E100897011 /* Which2BuyRebuildUITests.swift */,
 			);
 			path = Which2BuyRebuildUITests;
 			sourceTree = "<group>";
